@@ -1,1 +1,7 @@
-# bible-voice-nt
+# The Holy Bible in the author's voice: the New Testament
+
+Audio for the King James Version of the New Testament, read aloud in the voice of Engr. (Dr.) Joseph Yusuf ONNI. It plays in the Bible reader of The Living Library: https://onnijoseph.github.io/bible/
+
+The voice is recreated with AI from the author's own recordings, with the author's permission.
+
+The King James Version text is in the public domain.
